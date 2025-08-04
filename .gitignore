@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual env
+venv/
+env/
+
+# Logs
+*.log
+
+# Docker
+*.sock
+docker-compose.override.yml
+
+# Jenkins (if persisted)
+jenkins_home/
+
+# IDE/editor settings
+.vscode/
+.idea/
